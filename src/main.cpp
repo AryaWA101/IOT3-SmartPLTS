@@ -51,8 +51,8 @@
 #define USE_WOKWI_SIM 0
 
 /** @brief Wi-Fi credentials (update before flashing). */
-static const char *WIFI_SSID = "Bondo Poo";
-static const char *WIFI_PASSWORD = "mohmbagi";
+static const char *WIFI_SSID = "YOUR_WIFI_SSID";
+static const char *WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
 
 /** @brief MQTT Broker configuration (HiveMQ public broker). */
 static const char *MQTT_BROKER = "broker.hivemq.com";
@@ -70,7 +70,7 @@ static const char *TOPIC_EVENT = "smartplts/kelompok1/event";
  * - Discord: Full Webhook URL (e.g. "https://discord.com/api/webhooks/...")
  * - Telegram: Bot Token and Chat ID
  */
-static const char *DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1579089806967705711/9TLNunCUvcVl7wv5ARXWDKUeGugEMeNyplQ-0fLiQHeV4EGPNBvrHA_j95gW339fGU4q";
+static const char *DISCORD_WEBHOOK_URL = "";
 static const char *TELEGRAM_BOT_TOKEN = "";
 static const char *TELEGRAM_CHAT_ID = "";
 
